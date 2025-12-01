@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shika Offline Games</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+        .glow {
+            text-shadow: 0 0 8px #c813ec, 0 0 20px #c813ec;
+        }
+        .card-glow {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-glow:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px 5px rgba(200, 19, 236, 0.3);
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#c813ec",
+              "background-light": "#f8f6f8",
+              "background-dark": "#1f1022",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden" style="background-image: radial-gradient(circle at top left, rgba(200, 19, 236, 0.15), transparent 30%), radial-gradient(circle at bottom right, rgba(200, 19, 236, 0.1), transparent 40%);">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-lg">
+<div class="flex items-center p-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl">stadia_controller</span>
+<h2 class="text-slate-800 dark:text-white text-xl font-bold">Shika</h2>
+</div>
+<div class="flex-1"></div>
+<nav class="flex items-center gap-6">
+<a class="text-slate-600 dark:text-slate-300 text-base font-bold hover:text-primary dark:hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-300 text-base font-bold hover:text-primary dark:hover:text-primary transition-colors" href="#">About</a>
+</nav>
+</div>
+</header>
+<main class="flex-grow">
+<!-- HeadlineText -->
+<div class="py-12 md:py-20 px-4">
+<h1 class="text-slate-900 dark:text-white tracking-tight text-4xl md:text-5xl font-bold text-center glow">Choose Your Game</h1>
+</div>
+<!-- ImageGrid -->
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 md:gap-6 p-4 max-w-7xl mx-auto">
+<div class="card-glow bg-slate-200/50 dark:bg-slate-900/50 border border-slate-300/50 dark:border-slate-700/50 flex flex-col gap-3 rounded-xl justify-end p-4 aspect-square bg-cover bg-center group" data-alt="Tetris game art" style='background-image: linear-gradient(0deg, rgba(31, 16, 34, 0.8) 0%, rgba(31, 16, 34, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBfSRyFoPjWPYGC3mPR6k9-bnoI-w_PIkk0kHT9W2IL8GsE9LF_Jf_uucPTX7x-cgLy1gFcqUtdLcmUMsDczb7qFlfUS3LUG4ED0MW4W5RCV1t1a42ZOdMmH49YDMpQNU1-UUOPi9wRcoAcu2JkzRHUZiKKgqyFvX7uLo7JBFQ-vAJz8kviSDIQfbwdfoMKeqYig_HcXtJ5Z8yabo-H7hHmh49zHbJT3IdNa7pRmy78kkRfhjfZQD0MCZkliisZ2bMC8qfijTH-Do1z");'>
+<p class="text-white text-lg font-bold">Tetris</p>
+<button class="w-full bg-primary text-white font-bold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">Play</button>
+</div>
+<div class="card-glow bg-slate-200/50 dark:bg-slate-900/50 border border-slate-300/50 dark:border-slate-700/50 flex flex-col gap-3 rounded-xl justify-end p-4 aspect-square bg-cover bg-center group" data-alt="Snake game art" style='background-image: linear-gradient(0deg, rgba(31, 16, 34, 0.8) 0%, rgba(31, 16, 34, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAXY1whMjtDRIdPNbBu63ecORaQuWtl15iGDg4HTP3BTxHSuDNYSXTUBkcIG4sRF3T4jdHKIMbcS4bfocBOxuvh7bPt9ZUEsVEaFzcE43XeRmz974QbahDEYe9AODZK0fael7Nk4H_JvfM6tCFkXh9UKLyHVHngSy_uVeGDzXKzmMSPii5Ti-nlY21Wjd4YhNql4l5cSzmx2AQHIVaECQVuV7HFG8KRXN4PJ-v-D1t5_pkc5j_YMZ_fj25kFPg2b1dwlpWDs58M8Pgu");'>
+<p class="text-white text-lg font-bold">Snake</p>
+<button class="w-full bg-primary text-white font-bold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">Play</button>
+</div>
+<div class="card-glow bg-slate-200/50 dark:bg-slate-900/50 border border-slate-300/50 dark:border-slate-700/50 flex flex-col gap-3 rounded-xl justify-end p-4 aspect-square bg-cover bg-center group" data-alt="Memory Match game art" style='background-image: linear-gradient(0deg, rgba(31, 16, 34, 0.8) 0%, rgba(31, 16, 34, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBD1A6ljaEQVC9kR8WJjn-XUfC93TJPiFKrYQXT2UOdSIMos1zx0oKx_Svv9YU2OvavuLCBqDuOloC1N0qIwqevSP10vokqll35nD2fwG3ZCRH-GHDiTEJIWxE_o1LZIk-Y4tSyWxojMzHrIXNZK6Ez7PJczmYJfcqBCQkYXOZn4heQ4Yfcap3rFP8Eh22Rkjs-RCh0cqlKSFltvKBMR7JpQgkZzbhSsYy_3MsV1dkyn86Ajl5BBt6gu-8FIr_t9FC7KYmhLnT7STFu");'>
+<p class="text-white text-lg font-bold">Memory Match</p>
+<button class="w-full bg-primary text-white font-bold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">Play</button>
+</div>
+<div class="card-glow bg-slate-200/50 dark:bg-slate-900/50 border border-slate-300/50 dark:border-slate-700/50 flex flex-col gap-3 rounded-xl justify-end p-4 aspect-square bg-cover bg-center group" data-alt="Sudoku game art" style='background-image: linear-gradient(0deg, rgba(31, 16, 34, 0.8) 0%, rgba(31, 16, 34, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBpj7AhT5zUvjLE0CDL2x8gEVd0oJfu_hoA-eVmvHHo_ApEjhGcU4Y6pB7toZiW-d9zbJDdtwy5g6YAUcni5X6V97CwPOdQbU2uo84ja6C21YHOTyqOwhAMFiSNPpBqK3L2EzNDY3R_1R_TZ8lhUVUfMi36r6ZZM-cH8SRA6JMHefBf31qcojilb4B9blir02bcjhJSKZ9eFvB8FeziWAuGaymsxVaIfgINL4LGFOqOYNoZBZQTUL0qfNJvWPBIo7QT8L2V8EhAksaM");'>
+<p class="text-white text-lg font-bold">Sudoku</p>
+<button class="w-full bg-primary text-white font-bold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">Play</button>
+</div>
+<div class="card-glow bg-slate-200/50 dark:bg-slate-900/50 border border-slate-300/50 dark:border-slate-700/50 flex flex-col gap-3 rounded-xl justify-end p-4 aspect-square bg-cover bg-center group" data-alt="Tic Tac Toe game art" style='background-image: linear-gradient(0deg, rgba(31, 16, 34, 0.8) 0%, rgba(31, 16, 34, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuB-9K-ia2FwnrjNFaGWyqCbNZGYJcMU_-075wYINOvLBdQ2ibuZzxz4vBFN4w4sfuQ638GwcXrusJ7OpMZW1jW45RL8AR5yQoxDTuZrtmnC9e7lrjY7UKk--Z0lmlmVgKydxmaqMwI0U7HI7UuhX_87hwc4xri3A39NpbRn5OjE-AxvjR3NBs5YvH52_6TpnbmniDwiA-4YZrVfi6s8lOnuRr_ehQXnxjkOLATjeFJ-uZkoEQYLnoruFpajHffc61jViDKrqn6izVvi");'>
+<p class="text-white text-lg font-bold">Tic Tac Toe</p>
+<button class="w-full bg-primary text-white font-bold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">Play</button>
+</div>
+<div class="card-glow bg-slate-200/50 dark:bg-slate-900/50 border border-slate-300/50 dark:border-slate-700/50 flex flex-col gap-3 rounded-xl justify-end p-4 aspect-square bg-cover bg-center group" data-alt="Word Guess game art" style='background-image: linear-gradient(0deg, rgba(31, 16, 34, 0.8) 0%, rgba(31, 16, 34, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7WhVg58fJSOOxfYeNnyzs7Es6jDxYuy1U3dzAQrHXbXjUbdeQtPyMof04hOmrBrCOCjhylkOULhbKbKS8MTo6nXtcivEAyra8rcwNEOqMwOFoVbdBG_bz4jRXYcFY4zVYbjWU1tkPS0lhJenKp_P2R5yyUQZnLCCSSlwO15z67g5qMqAJ1gukQO3Lxkgxun7H4q5iWnEkYtw-3muP9xfzWUxbv3WtAKRqfcJxddefXncG7kbHQnIsXhOu5q7lUbuEMUjIrjkfOhJj");'>
+<p class="text-white text-lg font-bold">Word Guess</p>
+<button class="w-full bg-primary text-white font-bold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">Play</button>
+</div>
+<div class="card-glow bg-slate-200/50 dark:bg-slate-900/50 border border-slate-300/50 dark:border-slate-700/50 flex flex-col gap-3 rounded-xl justify-end p-4 aspect-square bg-cover bg-center group" data-alt="Maze Runner game art" style='background-image: linear-gradient(0deg, rgba(31, 16, 34, 0.8) 0%, rgba(31, 16, 34, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuCcPyyO4wyYwBS1T5qDknMT796D3pEFAmxFpAx3z4z6dAPacq3fyufZ5Hc8ugvYslzdTSHECplVBRKMCzAmKUGVvsORnfi52gwCZ3wJMtvMZvYforcxHT6azHdRJcl4ew6vc6J4qNJBZVC5--Y8GlkV39EMCM8AlB4yrSVymuG34iRhz_MDGgzjggDCjblQritKecL-jVMRSFdSc7zo8cppXZrrFCflTOL39PhZylaYCetLEKCjWmRUv-al2XcL7xeA-3iPUjJB_3Lj");'>
+<p class="text-white text-lg font-bold">Maze Runner</p>
+<button class="w-full bg-primary text-white font-bold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">Play</button>
+</div>
+<div class="card-glow bg-slate-200/50 dark:bg-slate-900/50 border border-slate-300/50 dark:border-slate-700/50 flex flex-col gap-3 rounded-xl justify-end p-4 aspect-square bg-cover bg-center group" data-alt="Pong game art" style='background-image: linear-gradient(0deg, rgba(31, 16, 34, 0.8) 0%, rgba(31, 16, 34, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBPuSe_FCdw03wJvg0bts4YlQMLseN1G7jHvz5dktoV6KYRCZ5IuUhSZZm09I7hUkQQy0PuqzTSUHViTGZBINeQafxwWnjRLYc1xTXAdVcZGG2LSIRh23hkCD6GvkZXVmZ1uh8ecRzZQ5QWelTBesgFBFoUD3PzhKLlPWsAL3isIOvOH8I0WSGZ3g6e6FRCyXq4U__ADjT6muUJnTjve_gSF-MyVHPRve2dvRN_9URFqWSyZsVCtIOhMSN9IlJs0U4KHKkRJVRT7i05");'>
+<p class="text-white text-lg font-bold">Pong</p>
+<button class="w-full bg-primary text-white font-bold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">Play</button>
+</div>
+<div class="card-glow bg-slate-200/50 dark:bg-slate-900/50 border border-slate-300/50 dark:border-slate-700/50 flex flex-col gap-3 rounded-xl justify-end p-4 aspect-square bg-cover bg-center group" data-alt="2048 game art" style='background-image: linear-gradient(0deg, rgba(31, 16, 34, 0.8) 0%, rgba(31, 16, 34, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuA2rKzPBS09ppwA-IWfVngWDQBnOOJ1BiCiWtXZ9UVT10mapjxsngDOVbQ4_JJonfhAUahZ71j-yg4jIgDTnJbCUhZS8RRKdKCyAx9FZ_YKYJC_aes-vFlRUt2zoo2iIK1H6L0QGewaCyai4C1F0gD5Dy6exeB7ZgeLc5UugYL7ud7Vh6KPLIuapKdugpnK8d2TkM8j7S7KOG8DCq_aRnbAMB7MENVVlrQq55uIUTo4NuDWm6OfviQcEU48lyt-M79yMtuup3RMygsm");'>
+<p class="text-white text-lg font-bold">2048</p>
+<button class="w-full bg-primary text-white font-bold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">Play</button>
+</div>
+<div class="card-glow bg-slate-200/50 dark:bg-slate-900/50 border border-slate-300/50 dark:border-slate-700/50 flex flex-col gap-3 rounded-xl justify-end p-4 aspect-square bg-cover bg-center group" data-alt="Flappy Bird game art" style='background-image: linear-gradient(0deg, rgba(31, 16, 34, 0.8) 0%, rgba(31, 16, 34, 0) 60%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuD7EoyTr1yAiDBJkpovH-J-OKTRc1yeQbud4jglKHj8BDfagMnCwRWv5FCFo-zGvtpXKKTvDNwwy_N1u-eMj20-Y3tZLDB-8f0SG-iwt3mHyFqn1Yxfy6lOFNe3oHbraTaQNAxtPjYrTfnp8CrM26jAg7ztx4JbdVbW2WoHZObRAWG-z23WhN0HtMgIhEP770zVS3uokU_KgPENQ5yFy8hk1WNuDUvI99hsaLxLLdpIo8FGsW4X3PyvaFaBtrGXR1k2qefuL2p9dUGK");'>
+<p class="text-white text-lg font-bold">Flappy Bird</p>
+<button class="w-full bg-primary text-white font-bold py-2 px-4 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300">Play</button>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="flex flex-col gap-6 px-5 py-10 text-center @container">
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal leading-normal">Made for travelers by Shika</p>
+</footer>
+</div>
+</body></html>
